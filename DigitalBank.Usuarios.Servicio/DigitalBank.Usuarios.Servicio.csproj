@@ -35,6 +35,7 @@
   <ItemGroup>
     <Compile Include="Contratos\IUsuarioService.cs" />
     <Compile Include="Contratos\UsuarioDto.cs" />
+    <Compile Include="Datos\IUsuarioRepositorio.cs" />
     <Compile Include="Datos\UsuarioRepositorio.cs" />
     <Compile Include="Negocio\UsuarioValidador.cs" />
     <Compile Include="UsuarioService.svc.cs">

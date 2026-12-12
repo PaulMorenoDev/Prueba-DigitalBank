@@ -14,13 +14,13 @@ namespace DigitalBank.Usuarios.Servicio
     /// </summary>
     public class UsuarioService : IUsuarioService
     {
-        private readonly UsuarioRepositorio _repositorio;
+        private readonly IUsuarioRepositorio _repositorio;
 
         public UsuarioService() : this(new UsuarioRepositorio()) { }
 
-        public UsuarioService(UsuarioRepositorio repositorio)
+        public UsuarioService(IUsuarioRepositorio repositorio)
         {
-            _repositorio = repositorio;
+            _repositorio = repositorio ?? throw new ArgumentNullException(nameof(repositorio));
         }
 
         public int Agregar(UsuarioDto usuario)
