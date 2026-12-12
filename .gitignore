@@ -1,0 +1,38 @@
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+[Pp]ackages/
+[Aa]rtifacts/
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.user
+*.suo
+*.cache
+*.log
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publicación y configuración privada
+[Pp]ublish/
+*.pubxml
+*.publishsettings
+*.pfx
+*.local.config
+.env
+.env.*
+!.env.example
+
+# SQL Server local (los scripts .sql se versionan)
+*.mdf
+*.ndf
+*.ldf
+*.bak
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
