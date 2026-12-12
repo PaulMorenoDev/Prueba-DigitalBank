@@ -32,6 +32,8 @@ TestResults/
 *.ndf
 *.ldf
 *.bak
+*.dbmdl
+*.jfm
 
 # Sistema operativo
 Thumbs.db

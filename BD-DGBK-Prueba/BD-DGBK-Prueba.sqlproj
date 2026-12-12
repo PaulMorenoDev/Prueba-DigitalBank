@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build">
   <Sdk Name="Microsoft.Build.Sql" Version="2.3.0" />
+  <!-- En Visual Studio usar los targets y las tareas de la misma instalación de SSDT. -->
+  <PropertyGroup Condition="'$(BuildingInsideVisualStudio)' == 'true' And '$(MSBuildRuntimeType)' == 'Full' And Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">
+    <BuildFromSSDT>true</BuildFromSSDT>
+    <SSDTPath></SSDTPath>
+  </PropertyGroup>
   <PropertyGroup>
     <Name>BD-DGBK-Prueba</Name>
+    <TargetFramework Condition="'$(MSBuildRuntimeType)' == 'Full'">net48</TargetFramework>
     <ProjectGuid>{048F9638-E4EE-4E4C-A2F1-189BB7704264}</ProjectGuid>
     <DSP>Microsoft.Data.Tools.Schema.Sql.Sql170DatabaseSchemaProvider</DSP>
     <ModelCollation>1033, CI</ModelCollation>
