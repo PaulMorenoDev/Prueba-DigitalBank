@@ -30,28 +30,36 @@ BEGIN
 
     IF @Accion = 'R'
     BEGIN
-        SELECT Id, Nombre, FechaNacimiento, Sexo
+        SELECT 
+            Id, 
+            Nombre, 
+            FechaNacimiento, 
+            Sexo
         FROM dbo.Usuario
         WHERE @Id IS NULL OR Id = @Id
         ORDER BY Nombre;
+
         RETURN;
     END
 
     IF @Accion = 'U'
     BEGIN
         UPDATE dbo.Usuario
-        SET Nombre = @Nombre,
-            FechaNacimiento = @FechaNacimiento,
-            Sexo = @Sexo
+            SET 
+                Nombre = @Nombre,
+                FechaNacimiento = @FechaNacimiento,
+                Sexo = @Sexo
         WHERE Id = @Id;
 
         SELECT @@ROWCOUNT AS FilasAfectadas;
+
         RETURN;
     END
 
     IF @Accion = 'D'
     BEGIN
-        DELETE FROM dbo.Usuario WHERE Id = @Id;
+        DELETE FROM dbo.Usuario 
+        WHERE Id = @Id;
 
         SELECT @@ROWCOUNT AS FilasAfectadas;
         RETURN;

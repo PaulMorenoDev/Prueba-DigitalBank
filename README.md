@@ -16,7 +16,7 @@ CRUD de usuarios con arquitectura por capas:
 
 | Carpeta | Contenido |
 |---|---|
-| `Database/` | Scripts en orden: base de datos, tabla, procedimiento CRUD, datos de prueba |
+| [BD-DGBK-Prueba](BD-DGBK-Prueba/) | Proyecto SQL con el esquema en `dbo/` y scripts de instalación manual en `Scripts/` |
 | `DigitalBank.Usuarios.Servicio/` | Contrato WCF (`IUsuarioService`), implementación, reglas de negocio y acceso a datos |
 | `DigitalBank.Usuarios.Web/` | Página **usuario** (`Usuario.aspx`) y página **usuario consulta** (`UsuarioConsulta.aspx`) |
 
@@ -28,7 +28,13 @@ CRUD de usuarios con arquitectura por capas:
 
 ## Cómo ejecutar
 
-1. Ejecutar en orden los scripts de `Database/` (01 a 04).
+1. Conectarse a SQL Server en SSMS o VS Code y ejecutar los archivos de [Scripts](BD-DGBK-Prueba/Scripts/) en orden, en la misma instancia. El perfil local y el servicio usan `localhost` con autenticación de Windows.
+   - [01_CrearBaseDatos.sql](BD-DGBK-Prueba/Scripts/01_CrearBaseDatos.sql) crea `DigitalBankPrueba` si no existe.
+   - [02_TablaUsuario.sql](BD-DGBK-Prueba/Scripts/02_TablaUsuario.sql) crea la tabla `dbo.Usuario`.
+   - [03_usp_Usuario_CRUD.sql](BD-DGBK-Prueba/Scripts/03_usp_Usuario_CRUD.sql) crea o actualiza el procedimiento CRUD.
+   - [04_DatosPrueba.sql](BD-DGBK-Prueba/Scripts/04_DatosPrueba.sql) es opcional. Cada ejecución agrega dos usuarios y muestra la lista.
+
+   Si ya se publicó el esquema con el proyecto SQL, se pueden omitir los pasos 01 a 03. Los scripts manuales quedan fuera de la compilación y la publicación.
 2. En `DigitalBank.Usuarios.Servicio/Web.config` revisar la cadena de conexión `DigitalBankDb`.
 3. Clic derecho en la solución > Propiedades > Proyectos de inicio múltiples: iniciar **Servicio** y **Web**.
 4. F5. Abrir `Usuario.aspx` para registrar y `UsuarioConsulta.aspx` para ver, modificar y eliminar.

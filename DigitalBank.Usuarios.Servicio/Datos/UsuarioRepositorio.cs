@@ -10,6 +10,7 @@ namespace DigitalBank.Usuarios.Servicio.Datos
     /// <summary>Acceso a datos con ADO.NET contra el procedimiento dbo.usp_Usuario_CRUD.</summary>
     public class UsuarioRepositorio
     {
+        #region Contructor // configuración
         private const string Procedimiento = "dbo.usp_Usuario_CRUD";
         private readonly string _cadenaConexion;
 
@@ -20,7 +21,9 @@ namespace DigitalBank.Usuarios.Servicio.Datos
         {
             _cadenaConexion = cadenaConexion;
         }
+        #endregion
 
+        #region CRUD
         public int Agregar(UsuarioDto u)
         {
             using (var cn = new SqlConnection(_cadenaConexion))
@@ -82,7 +85,9 @@ namespace DigitalBank.Usuarios.Servicio.Datos
                 return Convert.ToInt32(cmd.ExecuteScalar()) > 0;
             }
         }
+        #endregion
 
+        #region Helpers
         private static SqlCommand CrearComando(SqlConnection cn, string accion)
         {
             var cmd = new SqlCommand(Procedimiento, cn) { CommandType = CommandType.StoredProcedure };
@@ -96,5 +101,6 @@ namespace DigitalBank.Usuarios.Servicio.Datos
             cmd.Parameters.Add("@FechaNacimiento", SqlDbType.Date).Value = u.FechaNacimiento.Date;
             cmd.Parameters.Add("@Sexo", SqlDbType.Char, 1).Value = u.Sexo;
         }
+        #endregion
     }
 }

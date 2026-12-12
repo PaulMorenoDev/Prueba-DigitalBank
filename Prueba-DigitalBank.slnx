@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/1. BackEnd/">
+    <Project Path="DigitalBank.Usuarios.Servicio/DigitalBank.Usuarios.Servicio.csproj" Id="5d4a6238-c44f-46a4-ba11-022c25ede8ce" />
+  </Folder>
+  <Folder Name="/2. FrontEnd/">
+    <Project Path="DigitalBank.Usuarios.Web/DigitalBank.Usuarios.Web.csproj" Id="069e1615-b72d-4cf3-ade1-f338899858c4">
+      <BuildDependency Project="DigitalBank.Usuarios.Servicio/DigitalBank.Usuarios.Servicio.csproj" />
+    </Project>
+  </Folder>
+  <Folder Name="/3. Database/">
+    <Project Path="BD-DGBK-Prueba/BD-DGBK-Prueba.sqlproj" Id="048f9638-e4ee-4e4c-a2f1-189bb7704264">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+</Solution>
