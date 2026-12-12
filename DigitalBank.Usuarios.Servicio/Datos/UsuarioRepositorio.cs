@@ -10,7 +10,7 @@ namespace DigitalBank.Usuarios.Servicio.Datos
     /// <summary>Acceso a datos con ADO.NET contra el procedimiento dbo.usp_Usuario_CRUD.</summary>
     public class UsuarioRepositorio
     {
-        #region Contructor // configuración
+        #region Configuración y constructores
         private const string Procedimiento = "dbo.usp_Usuario_CRUD";
         private readonly string _cadenaConexion;
 

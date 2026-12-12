@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalBank.Usuarios.Servicio", "DigitalBank.Usuarios.Servicio\DigitalBank.Usuarios.Servicio.csproj", "{5D4A6238-C44F-46A4-BA11-022C25EDE8CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalBank.Usuarios.Web", "DigitalBank.Usuarios.Web\DigitalBank.Usuarios.Web.csproj", "{069E1615-B72D-4CF3-ADE1-F338899858C4}"
+	ProjectSection(ProjectDependencies) = postProject
+		{5D4A6238-C44F-46A4-BA11-022C25EDE8CE} = {5D4A6238-C44F-46A4-BA11-022C25EDE8CE}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D4A6238-C44F-46A4-BA11-022C25EDE8CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D4A6238-C44F-46A4-BA11-022C25EDE8CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D4A6238-C44F-46A4-BA11-022C25EDE8CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D4A6238-C44F-46A4-BA11-022C25EDE8CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{069E1615-B72D-4CF3-ADE1-F338899858C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{069E1615-B72D-4CF3-ADE1-F338899858C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{069E1615-B72D-4CF3-ADE1-F338899858C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{069E1615-B72D-4CF3-ADE1-F338899858C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

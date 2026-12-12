@@ -28,6 +28,10 @@ CRUD de usuarios con arquitectura por capas:
 
 ## Cómo ejecutar
 
+Abrir [Prueba-DigitalBank.sln](Prueba-DigitalBank.sln) en Visual Studio. Incluye el servicio WCF y la aplicación Web Forms. Para preparar la base de datos con los scripts basta con tener acceso a SQL Server.
+
+Para trabajar también con el proyecto SQL, abrir [Prueba-DigitalBank.slnx](Prueba-DigitalBank.slnx) en una instalación compatible con ese formato y con proyectos SQL de tipo SDK.
+
 1. Conectarse a SQL Server en SSMS o VS Code y ejecutar los archivos de [Scripts](BD-DGBK-Prueba/Scripts/) en orden, en la misma instancia. El perfil local y el servicio usan `localhost` con autenticación de Windows.
    - [01_CrearBaseDatos.sql](BD-DGBK-Prueba/Scripts/01_CrearBaseDatos.sql) crea `DigitalBankPrueba` si no existe.
    - [02_TablaUsuario.sql](BD-DGBK-Prueba/Scripts/02_TablaUsuario.sql) crea la tabla `dbo.Usuario`.

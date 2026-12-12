@@ -8,7 +8,7 @@ namespace DigitalBank.Usuarios.Servicio.Negocio
     /// <summary>Reglas de negocio del usuario. Lanza FaultException con todos los errores juntos.</summary>
     public static class UsuarioValidador
     {
-        private static readonly HashSet<string> SexosValidos = new HashSet<string> { "M", "F" }; // Tal vez convenga manejar numeros y en BD.
+        private static readonly HashSet<string> SexosValidos = new HashSet<string> { "M", "F" };
 
         public static void Validar(UsuarioDto usuario, bool esNuevo)
         {
