@@ -1,0 +1,1 @@
+<%@ ServiceHost Language="C#" Debug="true" Service="DigitalBank.Usuarios.Servicio.UsuarioService" CodeBehind="UsuarioService.svc.cs" %>
