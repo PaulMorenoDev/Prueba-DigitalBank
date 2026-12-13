@@ -8,9 +8,12 @@
     </Project>
   </Folder>
   <Folder Name="/3. Database/">
-    <Project Path="BD-DGBK-Prueba/BD-DGBK-Prueba.sqlproj" Id="048f9638-e4ee-4e4c-a2f1-189bb7704264">
-      <Build />
-      <Deploy />
-    </Project>
+    <File Path="docs/sql/01_CrearBaseDatos.sql" />
+    <File Path="docs/sql/02_TablaUsuario.sql" />
+    <File Path="docs/sql/03_usp_Usuario_CRUD.sql" />
+    <File Path="docs/sql/04_DatosPrueba.sql" />
+  </Folder>
+  <Folder Name="/4. Tests/">
+    <Project Path="DigitalBank.Usuarios.Tests/DigitalBank.Usuarios.Tests.csproj" Id="1ccb822f-ebd9-4934-a494-f96771090fd5" />
   </Folder>
 </Solution>

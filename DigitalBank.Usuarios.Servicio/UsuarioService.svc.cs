@@ -68,7 +68,6 @@ namespace DigitalBank.Usuarios.Servicio
             }
             catch (SqlException)
             {
-                // Aquí se puede registrar el error (log) antes de responder.
                 throw new FaultException("No fue posible completar la operación en la base de datos.");
             }
         }
